@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>행정안전부 주요 업무 안내 포털 | 국민과 함께하는 행정·안전</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 상단 공식 안내 바 -->
+  <div class="gov-top-bar">
+    <div class="container gov-top-inner">
+      <span class="gov-badge">대한민국 정부</span>
+      <span>행정안전부 주요 업무 및 대국민 서비스 안내 포털</span>
+    </div>
+  </div>
+
+  <!-- 헤더 & 내비게이션 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="행정안전부 정보포털 홈">
+        <div class="brand-mark" aria-hidden="true">行</div>
+        <div class="brand-text">
+          <strong>행정안전부</strong>
+          <span>주요 업무 국민안내 포털</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a href="#pillars">4대 핵심분야</a>
+        <a href="#duties">주요 업무</a>
+        <a href="#services">국민 생활서비스</a>
+        <a href="#safety">재난·안전 요령</a>
+        <a href="#faq">자주 묻는 질문</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#pillars">4대 핵심분야</a>
+      <a href="#duties">주요 업무</a>
+      <a href="#services">국민 생활서비스</a>
+      <a href="#safety">재난·안전 요령</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 히어로 섹션 -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">국민이 안전한 나라, 신뢰받는 디지털 정부</p>
+          <h1>행정안전부의 주요 업무를<br />한눈에 확인하세요</h1>
+          <p class="hero-desc">
+            디지털 정부혁신부터 국가 재난·안전 관리, 지방자치와 균형발전,
+            일상 속 민원·주민등록 서비스까지.<br />
+            국민의 더 안전하고 편리한 내일을 만드는 행정안전부의 핵심 역할을 한눈에 확인해 보세요.
+          </p>
+          <div class="hero-actions">
+            <a href="#duties" class="btn btn-primary">주요 업무 살펴보기</a>
+            <a href="#services" class="btn btn-outline">국민 생활서비스 바로가기</a>
+          </div>
+        </div>
+
+        <div class="hero-summary-card" aria-label="행정안전부 핵심 지표">
+          <h2>국민과 함께하는 핵심 역할</h2>
+          <ul class="summary-list">
+            <li>
+              <span class="summary-num">01</span>
+              <div>
+                <strong>디지털플랫폼정부</strong>
+                <p>정부24, 모바일 신분증, 국민비서 등 편리한 비대면 행정</p>
+              </div>
+            </li>
+            <li>
+              <span class="summary-num">02</span>
+              <div>
+                <strong>국가 재난·안전 총괄</strong>
+                <p>자연·사회재난 예방·대응·복구 및 민방위·안전문화 확산</p>
+              </div>
+            </li>
+            <li>
+              <span class="summary-num">03</span>
+              <div>
+                <strong>지방자치·균형발전</strong>
+                <p>지방재정 지원, 고향사랑기부제, 지역 맞춤형 발전 지원</p>
+              </div>
+            </li>
+            <li>
+              <span class="summary-num">04</span>
+              <div>
+                <strong>정부조직·민원·기록</strong>
+                <p>효율적 정부조직 운영, 주민등록·인감, 국가기록 보존</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4대 핵심 분야 -->
+    <section id="pillars" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">CORE PILLARS</span>
+          <h2>행정안전부 4대 핵심 분야</h2>
+          <p>국정 운영의 중추이자 국민 안전의 최전선에서 수행하는 4가지 핵심 영역입니다.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card" data-filter-target="digital">
+            <div class="pillar-icon">💻</div>
+            <h3>정부혁신 · 디지털정부</h3>
+            <p>국민 중심의 행정서비스 혁신과 데이터 기반 행정, 언제 어디서나 이용 가능한 디지털 정부를 구현합니다.</p>
+            <button class="text-link filter-jump" data-category="digital">관련 업무 보기 →</button>
+          </article>
+
+          <article class="pillar-card" data-filter-target="safety">
+            <div class="pillar-icon">🛡️</div>
+            <h3>재난 · 안전 관리</h3>
+            <p>각종 재난으로부터 국민의 생명과 재산을 보호하기 위해 예방·대비·대응·복구 전 과정을 총괄합니다.</p>
+            <button class="text-link filter-jump" data-category="safety">관련 업무 보기 →</button>
+          </article>
+
+          <article class="pillar-card" data-filter-target="local">
+            <div class="pillar-icon">🏛️</div>
+            <h3>지방자치 · 균형발전</h3>
+            <p>지방자치단체의 자율성과 역량을 높이고, 지방재정 확충과 지역 균형발전을 지원합니다.</p>
+            <button class="text-link filter-jump" data-category="local">관련 업무 보기 →</button>
+          </article>
+
+          <article class="pillar-card" data-filter-target="admin">
+            <div class="pillar-icon">📋</div>
+            <h3>정부조직 · 민원 · 기록</h3>
+            <p>합리적인 정부조직·인력 관리와 주민등록·민원제도 운영, 국가 중요 기록물의 보존·관리를 담당합니다.</p>
+            <button class="text-link filter-jump" data-category="admin">관련 업무 보기 →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 주요 업무 탐색기 -->
+    <section id="duties" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">MAIN DUTIES</span>
+          <h2>주요 업무 상세 안내</h2>
+          <p>분야별 필터와 키워드 검색으로 궁금한 행정안전부 업무를 빠르게 찾아보세요.</p>
+        </div>
+
+        <div class="duties-controls">
+          <div class="filter-tabs" role="tablist" aria-label="업무 분야 필터">
+            <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">전체</button>
+            <button class="tab-btn" data-category="digital" role="tab" aria-selected="false">디지털정부·혁신</button>
+            <button class="tab-btn" data-category="safety" role="tab" aria-selected="false">재난·안전</button>
+            <button class="tab-btn" data-category="local" role="tab" aria-selected="false">지방자치·재정</button>
+            <button class="tab-btn" data-category="admin" role="tab" aria-selected="false">조직·민원·기록</button>
+          </div>
+
+          <div class="search-box">
+            <label for="dutySearch" class="sr-only">업무 검색</label>
+            <input type="search" id="dutySearch" placeholder="예: 정부24, 재난문자, 고향사랑기부제, 주민등록..." />
+          </div>
+        </div>
+
+        <div id="dutiesGrid" class="duties-grid" aria-live="polite"></div>
+        <p id="emptyState" class="empty-state" hidden>검색 조건에 맞는 업무가 없습니다. 다른 키워드로 검색해 보세요.</p>
+      </div>
+    </section>
+
+    <!-- 국민 생활 밀착 서비스 -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">CITIZEN SERVICES</span>
+          <h2>국민 생활 밀착 서비스</h2>
+          <p>일상에서 자주 이용하는 행정안전부 대표 대국민 서비스를 모았습니다.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <span class="service-badge">민원·증명</span>
+            <h3>정부24</h3>
+            <p>주민등록등본, 가족관계증명서 등 각종 민원서류 발급과 정부 혜택을 한곳에서 신청할 수 있습니다.</p>
+            <span class="service-meta">온라인 · 모바일 24시간 이용</span>
+          </div>
+
+          <div class="service-card">
+            <span class="service-badge">안전신고</span>
+            <h3>안전신문고</h3>
+            <p>도로 파손, 불법 주정차, 시설물 위험 등 생활 속 안전 위험요소를 사진·영상으로 간편하게 신고합니다.</p>
+            <span class="service-meta">웹 · 앱 실시간 접수 및 처리 안내</span>
+          </div>
+
+          <div class="service-card">
+            <span class="service-badge">맞춤알림</span>
+            <h3>국민비서 (구삐)</h3>
+            <p>교통범칙금, 건강검진, 여권 만료 등 놓치기 쉬운 행정정보를 네이버·카카오·토스 등으로 알려드립니다.</p>
+            <span class="service-meta">민간 앱 연계 개인화 알림</span>
+          </div>
+
+          <div class="service-card">
+            <span class="service-badge">지역상생</span>
+            <h3>고향사랑e음</h3>
+            <p>주소지 외 지자체에 기부하고 세액공제 혜택과 지역 특산품 답례품을 받을 수 있는 공식 플랫폼입니다.</p>
+            <span class="service-meta">연간 최대 한도 내 세액공제</span>
+          </div>
+
+          <div class="service-card">
+            <span class="service-badge">신원확인</span>
+            <h3>모바일 신분증</h3>
+            <p>실물 신분증과 동일한 법적 효력을 갖는 모바일 운전면허증·주민등록증으로 편리하게 본인 확인을 합니다.</p>
+            <span class="service-meta">블록체인 기반 보안 적용</span>
+          </div>
+
+          <div class="service-card">
+            <span class="service-badge">데이터개방</span>
+            <h3>공공데이터포털</h3>
+            <p>국가기관과 지자체가 보유한 공공데이터를 파일·오픈API 형태로 국민과 기업에 무료로 개방합니다.</p>
+            <span class="service-meta">창업·연구·서비스 개발 지원</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 재난·안전 국민행동요령 -->
+    <section id="safety" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">SAFETY GUIDE</span>
+          <h2>재난·안전 국민행동요령</h2>
+          <p>위기 상황에서 나와 가족의 안전을 지키는 핵심 행동요령을 미리 확인하세요.</p>
+        </div>
+
+        <div class="safety-panel">
+          <div class="safety-tabs" role="tablist" aria-label="재난 유형 선택">
+            <button class="safety-tab active" data-disaster="typhoon" role="tab" aria-selected="true">태풍·호우</button>
+            <button class="safety-tab" data-disaster="earthquake" role="tab" aria-selected="false">지진</button>
+            <button class="safety-tab" data-disaster="fire" role="tab" aria-selected="false">화재</button>
+            <button class="safety-tab" data-disaster="heat" role="tab" aria-selected="false">폭염·한파</button>
+          </div>
+          <div id="safetyContent" class="safety-content"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 자주 묻는 질문 -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">FAQ</span>
+          <h2>자주 묻는 질문</h2>
+          <p>행정안전부 업무 및 서비스와 관련해 국민 여러분이 자주 문의하시는 내용입니다.</p>
+        </div>
+
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">행정안전부 주요 업무 안내 포털</strong>
+        <p class="footer-addr">세종특별자치시 도움6로 42 (어진동) | 정부민원안내콜센터 110</p>
+        <p class="footer-copy">본 포털은 행정안전부의 주요 업무와 대국민 서비스를 알기 쉽게 소개하기 위해 제작된 정보전달 포털입니다.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#pillars">4대 핵심분야</a>
+        <a href="#duties">주요 업무</a>
+        <a href="#services">국민 생활서비스</a>
+        <a href="#safety">재난·안전 요령</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 업무 상세 모달 -->
+  <div class="modal-backdrop" id="dutyModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="닫기">✕</button>
+      <span class="modal-badge" id="modalBadge"></span>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-section">
+        <h4>주요 추진 내용</h4>
+        <ul id="modalPoints"></ul>
+      </div>
+      <div class="modal-section">
+        <h4>국민 체감 혜택</h4>
+        <p id="modalBenefit"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
